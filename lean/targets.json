@@ -9,5 +9,34 @@
   "harness_revision": "37a30f9844354f84a03ea53e59afca8da5f730cf",
   "repository": "lean4human/L4H-20261208-205819-9276-KimberlingMosesConjecture6BRecurrence",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "Set $m=(k+2)hk+h-5$. Does the recurrence\n\n$$\nb_n=b_{n-1}+b_{n-m}-b_{n-m-1}\n$$\n\nhold for every integer $n\\ge m+1$ for every admissible pair $(a,b)$?",
+          "title": "Kimberling–Moses Conjecture 6 on the recurrence for the complementary sequence b",
+          "value": "The recurrence specifies a period for the gaps between consecutive terms of the complementary sequence. Its exact lag can be checked against the paper’s closed form when h = k = 2."
+        },
+        "zh": {
+          "statement": "令 $m=(k+2)hk+h-5$。对任意满足下列条件的序列对 $(a,b)$，是否对每个整数 $n\\ge m+1$ 都成立\n\n$$\nb_n=b_{n-1}+b_{n-m}-b_{n-m-1}\n$$",
+          "title": "Kimberling–Moses 猜想 6 中互补序列 b 的递推",
+          "value": "该递推为互补序列相邻两项之差指定一个周期。取 h = k = 2 时，可以用论文的显式公式核验所写的滞后量。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Clark Kimberling",
+          "Peter J. C. Moses"
+        ],
+        "locator": "Section 3, p. 8, Conjecture 6, final displayed recurrence for b.",
+        "path": "README.md",
+        "prior_credit": "Kimberling and Moses posed the displayed recurrence in Conjecture 6. Their Lemma 2 and Corollary 4 determine b for h = k = 2 and give b_5 = 7, b_6 = 8, b_18 = 22 and b_19 = 24. These values yield a counterexample to the printed recurrence at m = 13 and n = 19. Kimberling's OEIS A304810 gives the same four values. Bogdanov gave the a formula for this pair in 2019. The offset-zero construction and uniqueness in TrureTuring at 0f32282effa807a75103fd2a4049cebab2bf2f71 cover this pair in Lean in the course of treating Conjectures 14–16.",
+        "revision": "5fe689a45c36551110c0eebdee031ac2c7179ca1",
+        "sha256": "0a2b550c3fd77c5b0893c517bab92c2c4f6e5fbe72797f02e679bbd78763b2dd"
+      },
+      "state": "preparing",
+      "target_digest": "5d1ec9f447ab7013429bd3989f5030473a980df6ebe2e462e2e4409d0ffc9ac3"
+    }
+  }
 }
