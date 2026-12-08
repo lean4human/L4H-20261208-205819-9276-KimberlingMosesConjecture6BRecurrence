@@ -24,6 +24,30 @@
           "value": "该递推为互补序列相邻两项之差指定一个周期。取 h = k = 2 时，可以用论文的显式公式核验所写的滞后量。"
         }
       },
+      "review": {
+        "boundary_cases": "The reindexing includes t = 0, so the first admissible index n = m+1 is covered. The natural gap formula agrees with signed arithmetic throughout h,k ≥ 2.",
+        "correspondence": {
+          "conclusion": "For m = (k+2)hk+h−5 the assertion is bₙ = bₙ₋₁ + bₙ₋ₘ − bₙ₋ₘ₋₁ at every index n ≥ m+1.",
+          "correspondence": "The frozen manuscript, accepted Chinese translation and Lean file agree on the pair, parameter bounds, lag, index domain and additive rewriting of the recurrence.",
+          "definitions": "Section 1, p. 2 gives the complementary ranges and indexing. Page 8 gives the equation and the printed lag.",
+          "hypotheses": "h,k ≥ 2. The sequences are positive, strictly increasing, zero-indexed and complementary. b₀ = 1 and aₙ = bₕₙ + bₖₕₙ at every natural index.",
+          "reviewer": "site-review-UBHdbOEUpyHynL-DF8m3_05r38vXE6D2v7Gh3b_A_Ug",
+          "scope": "This covers the final displayed b-recurrence in Conjecture 6. The same-paper entries for the a-recurrence with seeds and the a-residue classes have distinct conclusions.",
+          "source_statement": "Clark Kimberling and Peter J. C. Moses, Complementary Equations with Advanced Subscripts, Journal of Integer Sequences 24 (2021), Article 21.3.3, §3, p. 8, Conjecture 6, final display."
+        },
+        "dependencies": "The target imports Mathlib.Order.Monotone.Basic. The original formulas in §3, pp. 4–6 justify the counterexample. The exact Lean disproof compiles against the frozen target in Lean 4.35.0, using the pinned Mathlib environment.",
+        "domains": "The term values are positive integers. The parameters h and k are at least two. Sequence indices are nonnegative integers.",
+        "evidence": {
+          "audit_sha256": "20dddc887aa3b43f0951c77cf15a5138b56e39dcafc7130aa33117b480ec398b",
+          "owner_pull_request": 1,
+          "proposal_sha256": "a5a0d4fa1cf6c57f767a084d533066126578ad4dbe825b2b57d78bc8e955ee9f"
+        },
+        "nonvacuity": "At h = k = 2, the full complementary pair from Theorem 3 and Corollary 4 satisfies the defining equation. At n = 19 the left side of the printed recurrence is 24 and the right side is 23.",
+        "preparer": "site-publication-5fe689a45c36551110c0eebdee031ac2c7179ca1",
+        "reviewer": "site-review-UBHdbOEUpyHynL-DF8m3_05r38vXE6D2v7Gh3b_A_Ug",
+        "source_sha256": "0a2b550c3fd77c5b0893c517bab92c2c4f6e5fbe72797f02e679bbd78763b2dd",
+        "target_digest": "5d1ec9f447ab7013429bd3989f5030473a980df6ebe2e462e2e4409d0ffc9ac3"
+      },
       "source": {
         "authors": [
           "Clark Kimberling",
@@ -35,7 +59,7 @@
         "revision": "5fe689a45c36551110c0eebdee031ac2c7179ca1",
         "sha256": "0a2b550c3fd77c5b0893c517bab92c2c4f6e5fbe72797f02e679bbd78763b2dd"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "5d1ec9f447ab7013429bd3989f5030473a980df6ebe2e462e2e4409d0ffc9ac3"
     }
   }
