@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The common lower endpoint h = k = 2 is included.",
+      "clause": "parameters",
+      "conclusion": "The proposition takes all admissible choices of the two index multipliers.",
+      "definitions": "Natural numbers bounded below by 2 represent exactly these integers.",
+      "dependencies": "Section 3, p. 8, first paragraph of Conjecture 6.",
+      "hypotheses": "Both inequalities in the opening of Conjecture 6 are required.",
+      "nonvacuity": "Theorem 3 gives a pair at h = k = 2.",
+      "quantifiers": "The claim applies to every pair of integers h and k satisfying the bounds.",
+      "scope_and_credit": "Kimberling and Moses state the general parameter range.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Zero is an index and each term has value at least 1.",
+      "clause": "complementarity",
+      "conclusion": "Every positive integer occurs exactly once in the pair of sequences.",
+      "definitions": "The two ranges are disjoint and cover the positive integers. Strict increase gives a unique index within each range.",
+      "dependencies": "Section 1, p. 2, defines the two sequences. Section 3, p. 8, specifies strict increase and complementarity.",
+      "hypotheses": "Positivity and strict increase are imposed on both sequences.",
+      "nonvacuity": "At h = k = 2 the first sequence occupies residues 2, 10 and 17 in each block of length 21, and the second sequence occupies the other residues.",
+      "quantifiers": "Both sequences are total on the natural indices. Disjointness is tested at every pair of indices and coverage at every positive integer.",
+      "scope_and_credit": "Kimberling and Moses use the same complementary-sequence convention throughout the paper.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The equation includes n = 0 and the two summands coincide there.",
+      "clause": "seed-and-equation",
+      "conclusion": "At zero the equation gives a₀ = b₀ + b₀ = 2.",
+      "definitions": "Both summands are terms of b, at the product indices hn and khn.",
+      "dependencies": "Section 3, p. 8, opening of Conjecture 6. Theorem 3 and Corollary 4 give the boundary parameter case.",
+      "hypotheses": "The seed fixes b at index zero and the complementary equation holds throughout the pair.",
+      "nonvacuity": "The closed forms from Lemma 2, Theorem 3 and Corollary 4 satisfy the equation at every index for h = k = 2.",
+      "quantifiers": "For every admissible h and k, the condition applies to every natural index of every qualifying pair.",
+      "scope_and_credit": "This is the equation that introduces all three assertions of Conjecture 6.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The minimum m is 13, attained at h = k = 2.",
+      "clause": "printed-lag",
+      "conclusion": "The lag is exactly the printed expression, with multiplication by both h and k.",
+      "definitions": "Lean uses natural subtraction. From h and k at least 2, the expression before subtraction is at least 18.",
+      "dependencies": "The final display of Conjecture 6 on p. 8 gives the expression. The Lean audit checks the integer coercion under the parameter bounds.",
+      "hypotheses": "The parameter bounds suffice for the natural lag to agree with the signed expression.",
+      "nonvacuity": "For h = k = 2, the first eligible recurrence index is 14.",
+      "quantifiers": "The lag is a function of each admissible h and k.",
+      "scope_and_credit": "This records the lag printed by Kimberling and Moses in the journal version.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At n = m + 1, the last subscript is zero. Each larger n is represented once by t.",
+      "clause": "b-recurrence",
+      "conclusion": "Adding b(t) on both sides gives exactly the equality in Lean. The equivalence with the signed formula was checked independently.",
+      "definitions": "With n = t + m + 1, the remaining indices n − 1, n − m and n − m − 1 equal t + m, t + 1 and t respectively.",
+      "dependencies": "The final recurrence on p. 8 gives the claim. Lemma 2, Theorem 3, and Corollary 4 give the four terms used in the disproof.",
+      "hypotheses": "The prerequisites are the complementary pair and its equation at the given parameters.",
+      "nonvacuity": "At h = k = 2 and n = 19, the formula requires 24 = 22 + 8 − 7. The full infinite pair satisfies the hypotheses.",
+      "quantifiers": "The assertion ranges over all qualifying pairs and all indices at which the displayed terms are defined.",
+      "scope_and_credit": "This is the complete assertion about b. Conjecture 6 also presents the separate recurrence with seeds and the separate residue-class assertion for a.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "a5a0d4fa1cf6c57f767a084d533066126578ad4dbe825b2b57d78bc8e955ee9f",
+  "repository": "lean4human/L4H-20261208-205819-9276-KimberlingMosesConjecture6BRecurrence",
+  "reviewer_operation": "site-review-UBHdbOEUpyHynL-DF8m3_05r38vXE6D2v7Gh3b_A_Ug",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The final displayed assertion on p. 8 and its opening hypotheses were checked against the journal PDF. The definition on p. 2 supplies the positive partition and zero index. The two remaining assertions on p. 8 concern a and have distinct topic IDs. The frozen text preserves all hypotheses and the printed lag. The Lean reindexing n = t + m + 1 is a bijection onto the admissible indices, and the additive form is equivalent to the signed recurrence there. The 2021 authors are credited for the conjecture and the closed forms in §3, pp. 4–6 from which the negative answer follows on substitution.",
+  "source_digest": "0a2b550c3fd77c5b0893c517bab92c2c4f6e5fbe72797f02e679bbd78763b2dd",
+  "target_id": "proposition"
+}
